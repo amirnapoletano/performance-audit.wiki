@@ -134,4 +134,6 @@ t="Screenshot 2025-04-16 at 10 27 23" src="https://github.com/user-attachments/a
 
 <img width="1400" alt="Screenshot 2025-04-16 at 10 27 06"
 <img width="1400" alt="Screenshot 2025-04-16 at 10 27 15" src="https://github.com/user-attachments/assets/4224dae6-ca72-4a96-aee9-2eea54bc6f80" />
- src="https://github.com/user-attachments/assets/a1c31d5d-e7cc-4f8b-be75-b6fab9d70c9b" />
+
+
+<img width="1702" alt="Screenshot 2025-04-16 at 10 30 32" src="https://github.com/user-attachments/assets/55959746-5da5-4c09-92db-30a74bf1d1ea" />
