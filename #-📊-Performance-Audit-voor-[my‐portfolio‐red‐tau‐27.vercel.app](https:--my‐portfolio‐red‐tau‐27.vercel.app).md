@@ -42,33 +42,25 @@ In deze audit onderzoeken ik de prestaties van mijn portfolio website, met name 
 📌 **Oplossing:**
 - Split je JavaScript bundles
 - Gebruik lazy loading voor modules
-- Verwijder onnodige dependencies (zoals TronLink of Klarna scripts als je die niet nodig hebt)
-
 ---
-
 ### 3. 🖼️ **Afbeeldingen zijn te zwaar en niet geoptimaliseerd**
 - Totale besparing mogelijk: > **3 MB**
-- PNG’s ipv WebP
-- Geen expliciete `width` en `height`
+- PNG’s in plaats van WebP
+- Geen expliciete `width` en `height`, die moet ik toevoegen.
 
 📌 **Oplossing:**
-- Gebruik WebP of AVIF formaat
-- Voeg `width` en `height` toe aan `<img>` tags
+- Gebruik WebP of AVIF formaat voor de laadtijd, zo maak je afbeldingen veel minder zwaar.
+- Voeg `width` en `height` toe aan `<img>` tags.
 - Gebruik `loading="lazy"` voor offscreen afbeeldingen
 
 ---
-
-### 4. 🌍 **Externe scripts blokkeren de hoofdthread**
-- TronLink, Klarna, GitHub avatars etc.
-- Niet kritisch voor de eerste weergave
-
 📌 **Oplossing:**
 - Laad scripts **na** de belangrijkste content (via `defer` of `async`)
-- Verwijder overbodige scripts of test in incognito voor zuivere audit
+- Verwijder overbodige scripts of test in incognito voor betere audit, vaak komt dit ook door extenties.
 
 ---
-
-### 5. 🗃️ **Caching & compressie ontbreken op sommige assets**
+ 
+### 5. 🗃️ **Caching & compressie ontbreken op sommige assets (dit is een complexe concept te snappen, verdiep daar in)**
 - Geen text compression op sommige bestanden
 - Cache policy mist op 2 resources
 
@@ -90,4 +82,56 @@ In deze audit onderzoeken ik de prestaties van mijn portfolio website, met name 
 | 🧪 Test opnieuw in Incognito Mode | Zuiverder resultaat zonder extensies |
 
 ---
+## Screenshots van de audit:
 
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 23 14" src="https://github.com/user-attachments/assets/867b90a7-2b39-4b50-8db6-cacc7930f4c4" />
+<img width="1400" alt="Screenshot 2025-04-16 at 10 23 24" src="https://github.com/user-attachments/assets/622491af-045d-4c7d-946b-92f9b8bbc69a" />
+<img width="1400" alt="Screenshot 2025-04-16 at 10 23 45" src="https://github.com/user-attachments/assets/e8318c91-35c3-45c2-9a5b-cd6eef4fb510" />
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 23 59" src="https://github.com/user-attachments/assets/3ebafe2c-cd49-45d1-bc67-e1c27dda4526" />
+
+
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 24 09" src="https://github.com/user-attachments/assets/ba540618-6123-4f6c-8dce-19f575588614" />
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 24 19" src="https://github.com/user-attachments/assets/ed965b4a-b754-4a2e-a184-c1aba964aa19" />
+
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 24 32" src="https://github.com/user-attachments/assets/9f9c7757-eb0f-4133-8677-3f078aab27f0" />
+<img width="1400" alt="Screenshot 2025-04-16 at 10 24 38" src="https://github.com/user-attachments/assets/6221cce6-bbb8-44b7-9272-6b119c81c134" />
+
+
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 25 18" src="https://github.com/user-attachments/assets/fe593dca-21bd-4927-9194-28b856dac7bb" />
+
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 25 33" src="https://github.com/user-attachments/assets/4d778eef-1646-472b-9b47-6b2e55da7569" />
+
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 25 44" src="https://github.com/user-attachments/assets/55bb6baa-499f-4dbc-b3ab-621b22fede97" />
+<img width="1400" alt="Screenshot 2025-04-16 at 10 25 55" src="https://github.com/user-attachments/assets/c9052f9e-e382-455c-97a1-03d68617ba44" />
+
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 26 06" src="https://github.com/user-attachments/assets/69265802-7d88-4fbb-a9ae-5368cb3844a2" />
+
+
+
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 26 21" src="https://github.com/user-attachments/assets/b2d1b319-fc4c-4ebe-967d-01b816c5291a" />
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 26 31" src="https://github.com/user-attachments/assets/eabd431d-5cf9-4ed5-9966-07b15890ddf5" />
+
+
+
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 26 44" src="https://github.com/user-attachments/assets/9c6a7f58-e2cc-4ac8-94e1-fe2a0c9fcc12" />
+<img width="1400" alt="Screenshot 2025-04-16 at 10 26 57" src="https://github.com/user-attachments/assets/9d66cf07-4281-460b-b26b-65dd58730688" />
+
+<img width="1400" al
+<img width="1400" alt="Screenshot 2025-04-16 at 10 27 32" src="https://github.com/user-attachments/assets/fde351a1-63db-457b-9ca3-107add0882aa" />
+t="Screenshot 2025-04-16 at 10 27 23" src="https://github.com/user-attachments/assets/273506fe-1776-461f-b32a-0873557e531b" />
+
+<img width="1400" alt="Screenshot 2025-04-16 at 10 27 06"
+<img width="1400" alt="Screenshot 2025-04-16 at 10 27 15" src="https://github.com/user-attachments/assets/4224dae6-ca72-4a96-aee9-2eea54bc6f80" />
+ src="https://github.com/user-attachments/assets/a1c31d5d-e7cc-4f8b-be75-b6fab9d70c9b" />
