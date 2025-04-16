@@ -90,3 +90,4 @@ In deze audit onderzoeken ik de prestaties van mijn portfolio website, met name 
 | 🧪 Test opnieuw in Incognito Mode | Zuiverder resultaat zonder extensies |
 
 ---
+
