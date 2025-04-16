@@ -1,7 +1,7 @@
 # 📊 Performance Audit voor [[my-portfolio-red-tau-27.vercel.app](https://my-portfolio-red-tau-27.vercel.app/)](https://my-portfolio-red-tau-27.vercel.app)
 
 ## 🧠 Doel van deze audit
-In deze audit onderzoeken we de prestaties van mijn portfolio website, met name gericht op laadtijd, Core Web Vitals en optimalisatiepunten. De resultaten zijn verkregen via Lighthouse (Mobile test) in Google Chrome.
+In deze audit onderzoeken ik de prestaties van mijn portfolio website, met name gericht op laadtijd, Core Web Vitals en optimalisatiepunten. De resultaten zijn verkregen via Lighthouse (Mobile test) in Google Chrome.
 
 ---
 
