@@ -1,4 +1,20 @@
-# 📊 Performance Audit voor [my-portfolio-red-tau-27.vercel.app](https://my-portfolio-red-tau-27.vercel.app)
+<html><head></head><body><h1>📊 Performance Audit voor <a href="https://my-portfolio-red-tau-27.vercel.app/">my-portfolio-red-tau-27.vercel.app</a></h1>
+<h2>🧠 Doel van deze audit</h2>
+<p>In deze audit onderzoeken we de prestaties van mijn portfolio website, met name gericht op laadtijd, Core Web Vitals en optimalisatiepunten. De resultaten zijn verkregen via Lighthouse (Mobile test) in Google Chrome.</p>
+<hr>
+<h2>📱 Lighthouse (Mobile) Resultaten</h2>
+<p><strong>Performance Score:</strong> 42 / 100 🔴</p>
+
+Metric | Waarde | Richtlijn | Status
+-- | -- | -- | --
+First Contentful Paint (FCP) | 4.6 s | < 1.8 s | ❌
+Largest Contentful Paint (LCP) | 15.5 s | < 2.5 s | ❌
+Total Blocking Time (TBT) | 680 ms | < 200 ms | ❌
+Speed Index | 7.9 s | < 3.4 s | ❌
+Cumulative Layout Shift (CLS) | 0 | < 0.1 | ✅
+
+
+<hr></body></html># 📊 Performance Audit voor [[my-portfolio-red-tau-27.vercel.app](https://my-portfolio-red-tau-27.vercel.app/)](https://my-portfolio-red-tau-27.vercel.app)
 
 ## 🧠 Doel van deze audit
 In deze audit onderzoeken we de prestaties van mijn portfolio website, met name gericht op laadtijd, Core Web Vitals en optimalisatiepunten. De resultaten zijn verkregen via Lighthouse (Mobile test) in Google Chrome.
