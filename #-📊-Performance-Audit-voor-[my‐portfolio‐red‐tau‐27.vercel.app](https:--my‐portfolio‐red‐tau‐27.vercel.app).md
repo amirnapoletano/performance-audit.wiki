@@ -90,12 +90,3 @@ In deze audit onderzoeken we de prestaties van mijn portfolio website, met name 
 | 🧪 Test opnieuw in Incognito Mode | Zuiverder resultaat zonder extensies |
 
 ---
-
-## 📸 Screenshots
-(Screenshots toevoegen zoals in je Lighthouse rapporten: Mobiel score, LCP grafiek, JavaScript breakdown, afbeelding optimalisatie, etc.)
-
----
-
-Als je wil, kan ik dit ook omzetten in een `.md` bestand voor je of verder aanvullen met Desktop & PageSpeed data.
-
-Wil je dat? 😄
